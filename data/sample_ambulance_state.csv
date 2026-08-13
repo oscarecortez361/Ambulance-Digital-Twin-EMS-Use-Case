@@ -1,0 +1,7 @@
+timestamp,vehicle_speed_mph,cabin_temperature_f,stretcher_locked,rear_door_closed,monitor_available,oxygen_supply_percent,equipment_items_ready
+2026-08-13T15:00:00Z,0.0,72.1,true,true,true,88.0,16
+2026-08-13T15:00:30Z,18.5,72.4,true,true,true,87.8,16
+2026-08-13T15:01:00Z,34.2,72.7,true,true,true,87.5,16
+2026-08-13T15:01:30Z,29.6,73.0,false,true,true,87.2,15
+2026-08-13T15:02:00Z,0.0,73.2,true,false,true,87.0,15
+2026-08-13T15:02:30Z,0.0,73.4,true,true,false,86.8,14
